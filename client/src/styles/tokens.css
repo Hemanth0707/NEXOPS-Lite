@@ -1,0 +1,131 @@
+/*
+ * NEXOPS Lite — Midnight / Cobalt Design System Tokens
+ * Centralized source of truth for color, typography, spacing, radii, depth, and motion.
+ */
+
+:root {
+  /* Core brand palette — midnight navy, porcelain white, single cobalt accent */
+  --midnight: #0a1022;
+  --midnight-deep: #070b18;
+  --midnight-elevated: #10172e;
+  --midnight-surface: #151e3a;
+  --midnight-border: rgba(255, 255, 255, 0.08);
+  --midnight-border-subtle: rgba(255, 255, 255, 0.06);
+
+  --cobalt: #2952f5;
+  --cobalt-hover: #1f44db;
+  --cobalt-active: #1836b8;
+  --cobalt-soft: rgba(41, 82, 245, 0.07);
+  --cobalt-ring: rgba(41, 82, 245, 0.22);
+  --cobalt-glow: rgba(41, 82, 245, 0.28);
+
+  --ice: #a8c7ff;
+  --ice-soft: rgba(168, 199, 255, 0.14);
+  --ice-dim: rgba(168, 199, 255, 0.52);
+
+  --porcelain: #f5f6f9;
+  --surface: #ffffff;
+  --surface-subtle: #fafbfd;
+  --surface-hover: #f2f4f8;
+  --surface-muted: #edf0f5;
+
+  /* Typography colors */
+  --ink: #0a1022;
+  --ink-secondary: #343d52;
+  --ink-muted: #5f697f;
+  --ink-subtle: #828ca1;
+  --ink-on-dark: #f4f6fb;
+  --ink-on-dark-muted: #98a4be;
+  --ink-on-dark-subtle: #667390;
+
+  /* Fine hairline borders */
+  --border: #e4e8f0;
+  --border-subtle: #edf0f5;
+  --border-strong: #cfd6e3;
+
+  /* Restrained semantic incident states — whisper-quiet tints for scannability */
+  --state-critical-fg: #a61f16;
+  --state-critical-bg: #fdf5f4;
+  --state-critical-border: #f2d4d0;
+  --state-critical-dot: #cf2a1f;
+
+  --state-amber-fg: #8c4b07;
+  --state-amber-bg: #fdf8ef;
+  --state-amber-border: #eedeb9;
+  --state-amber-dot: #c97310;
+
+  --state-cobalt-fg: #1d40c7;
+  --state-cobalt-bg: #f3f6ff;
+  --state-cobalt-border: #d4defc;
+  --state-cobalt-dot: #2952f5;
+
+  --state-green-fg: #0d633e;
+  --state-green-bg: #f2faf5;
+  --state-green-border: #cae7d6;
+  --state-green-dot: #178a56;
+
+  --state-neutral-fg: #4b556b;
+  --state-neutral-bg: #f5f6fa;
+  --state-neutral-border: #e1e5ee;
+  --state-neutral-dot: #747f96;
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
+    "Segoe UI", Inter, "Helvetica Neue", Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Segoe UI", Inter, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Layout metrics (8px rhythm) */
+  --sidebar-width: 232px;
+  --sidebar-compact: 68px;
+  --topbar-height: 58px;
+  --content-max: 1180px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Disciplined architectural corner radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+
+  /* Subtle elevation */
+  --shadow-xs: 0 1px 1px rgba(10, 16, 34, 0.03);
+  --shadow-sm: 0 1px 2px rgba(10, 16, 34, 0.035), 0 6px 18px rgba(10, 16, 34, 0.025);
+  --shadow-dialog: -12px 0 48px rgba(10, 16, 34, 0.14), -1px 0 0 rgba(10, 16, 34, 0.06);
+  --shadow-popover: 0 14px 36px rgba(10, 16, 34, 0.14), 0 2px 6px rgba(10, 16, 34, 0.06);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 140ms;
+  --duration-base: 200ms;
+  --duration-slow: 280ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0.01ms;
+    --duration-base: 0.01ms;
+    --duration-slow: 0.01ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
